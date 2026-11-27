@@ -9,11 +9,11 @@
 A self-hosted KOOK channel tool. Bind a bot in the web panel, type a line, and the bot says it in the pinned voice channel.
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![CI](https://github.com/chius-n/kook-bot/actions/workflows/image.yml/badge.svg)](https://github.com/chius-n/kook-bot/actions/workflows/image.yml)
-[![Docker GHCR](https://img.shields.io/badge/Docker-GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/chius-n/kook-bot/pkgs/container/kook-bot)
+[![CI](https://github.com/chius-cc/kook-bot/actions/workflows/image.yml/badge.svg)](https://github.com/chius-cc/kook-bot/actions/workflows/image.yml)
+[![Docker GHCR](https://img.shields.io/badge/Docker-GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/chius-cc/kook-bot/pkgs/container/kook-bot)
 [![Go](https://img.shields.io/badge/Language-Go-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 
-[Issues](https://github.com/chius-n/kook-bot/issues) · [Image](https://github.com/chius-n/kook-bot/pkgs/container/kook-bot)
+[Issues](https://github.com/chius-cc/kook-bot/issues) · [Image](https://github.com/chius-cc/kook-bot/pkgs/container/kook-bot)
 
 </div>
 
@@ -43,7 +43,7 @@ Do not run KOOK-TTS with the same token. The two processes fight over one Websoc
 ### Published image
 
 ```bash
-git clone https://github.com/chius-n/kook-bot.git
+git clone https://github.com/chius-cc/kook-bot.git
 cd kook-bot
 cp compose.env.example .env
 ```
@@ -51,7 +51,7 @@ cp compose.env.example .env
 Edit `.env`. `KOOKBOT_SECRET` must be at least 32 bytes. Set `KOOKBOT_UI_PASSWORD`, then:
 
 ```bash
-KOOKBOT_IMAGE=ghcr.io/chius-n/kook-bot
+KOOKBOT_IMAGE=ghcr.io/chius-cc/kook-bot
 KOOKBOT_IMAGE_TAG=<git short SHA published by Actions>
 ```
 
@@ -137,7 +137,7 @@ The bot token is not an environment variable. `.env` holds only the process secr
 | `KOOKBOT_LOG_LEVEL` | no | `info` | `debug` logs the spoken text |
 | `KOOKBOT_COOKIE_SECURE` | no | empty | Set to `1` to mark cookies Secure |
 | `KOOKBOT_TTS_ALLOW_PRIVATE` | no | empty | Set to `1` to allow a private TTS URL |
-| `KOOKBOT_IMAGE` | no | `kookbot` | Compose only. The published name is `ghcr.io/chius-n/kook-bot` |
+| `KOOKBOT_IMAGE` | no | `kookbot` | Compose only. The published name is `ghcr.io/chius-cc/kook-bot` |
 | `KOOKBOT_IMAGE_TAG` | required by Compose | — | Git short SHA. Do not use `latest` |
 
 ## 🏗️ Architecture
