@@ -9,11 +9,11 @@
 自托管的 KOOK 频道工具。在网页里绑定机器人，输入文字，由机器人自己在钉住的语音频道里说出来。
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![CI](https://github.com/chius-me/kook-bot/actions/workflows/image.yml/badge.svg)](https://github.com/chius-me/kook-bot/actions/workflows/image.yml)
-[![Docker GHCR](https://img.shields.io/badge/Docker-GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/chius-me/kook-bot/pkgs/container/kook-bot)
+[![CI](https://github.com/chius-n/kook-bot/actions/workflows/image.yml/badge.svg)](https://github.com/chius-n/kook-bot/actions/workflows/image.yml)
+[![Docker GHCR](https://img.shields.io/badge/Docker-GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/chius-n/kook-bot/pkgs/container/kook-bot)
 [![Go](https://img.shields.io/badge/Language-Go-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 
-[问题反馈](https://github.com/chius-me/kook-bot/issues) · [镜像](https://github.com/chius-me/kook-bot/pkgs/container/kook-bot)
+[问题反馈](https://github.com/chius-n/kook-bot/issues) · [镜像](https://github.com/chius-n/kook-bot/pkgs/container/kook-bot)
 
 </div>
 
@@ -43,7 +43,7 @@
 ### 用已发布的镜像
 
 ```bash
-git clone https://github.com/chius-me/kook-bot.git
+git clone https://github.com/chius-n/kook-bot.git
 cd kook-bot
 cp compose.env.example .env
 ```
@@ -51,7 +51,7 @@ cp compose.env.example .env
 编辑 `.env`：`KOOKBOT_SECRET` 至少 32 字节，填上 `KOOKBOT_UI_PASSWORD`，并写上：
 
 ```bash
-KOOKBOT_IMAGE=ghcr.io/chius-me/kook-bot
+KOOKBOT_IMAGE=ghcr.io/chius-n/kook-bot
 KOOKBOT_IMAGE_TAG=<Actions 发布的 git 短 SHA>
 ```
 
@@ -137,7 +137,7 @@ Bot Token 不写在环境变量里。`.env` 只放启动口令。
 | `KOOKBOT_LOG_LEVEL` | 否 | `info` | `debug` 会记下代说文本 |
 | `KOOKBOT_COOKIE_SECURE` | 否 | 空 | 设为 `1` 时，cookie 带 Secure |
 | `KOOKBOT_TTS_ALLOW_PRIVATE` | 否 | 空 | 设为 `1` 才允许私网 TTS 地址 |
-| `KOOKBOT_IMAGE` | 否 | `kookbot` | 只给 Compose 用。发布镜像写 `ghcr.io/chius-me/kook-bot` |
+| `KOOKBOT_IMAGE` | 否 | `kookbot` | 只给 Compose 用。发布镜像写 `ghcr.io/chius-n/kook-bot` |
 | `KOOKBOT_IMAGE_TAG` | Compose 必填 | — | git 短 SHA。不要写 `latest` |
 
 ## 🏗️ 架构
